@@ -1,0 +1,25 @@
+# C Programming
+
+Documenting my progress in C programming as I develop my foundation for embedded systems engineering.
+
+## Topics Studied
+- Variables and Data Types
+- Operators
+- Conditional Statements
+- Loops
+- Functions
+- Arrays and Strings
+- Pointers
+- Structures and Unions
+- Enumerations
+- Bitwise Operations
+- Storage Classes
+
+## Current Focus
+- Embedded C
+- Memory management
+- Low-level programming
+- Writing efficient C code
+
+## Goal
+Build a strong C programming foundation for firmware development and microcontroller programming.

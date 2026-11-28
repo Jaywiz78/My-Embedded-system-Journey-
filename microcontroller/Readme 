@@ -1,0 +1,26 @@
+# Microcontrollers
+
+Exploring microcontroller architecture, hardware peripherals, and low-level programming.
+
+## Areas of Study
+- Microcontroller Architecture
+- CPU and Registers
+- GPIO
+- Timers and Counters
+- Interrupts
+- ADC and DAC
+- PWM
+- Memory Architecture (Flash, SRAM, EEPROM)
+- Communication Protocols (UART, SPI, I2C)
+
+## Platforms
+- ESP32
+- STM32
+- Arduino Uno
+- Raspberry 
+
+## Current Focus
+Understanding how microcontrollers work internally, from their architecture to peripheral control and firmware development.
+
+## Goal
+Develop strong hardware-level understanding and practical microcontroller programming skills.
